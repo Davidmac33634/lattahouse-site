@@ -65,3 +65,15 @@ footer a{color:#f0dfb8}
 .contact{text-align:center}
 .contact .email{font-family:"Playfair Display",Georgia,serif;font-size:clamp(26px,4vw,38px);color:var(--red);text-decoration:none}
 @media(max-width:820px){.ba{grid-template-columns:1fr}}
+/* Christmas banner */
+.xmas{padding:0;border-bottom:3px solid var(--brown);background:#0f1a2e}
+.xmas-fig{position:relative;margin:0}
+.xmas-fig img{width:100%;height:auto;aspect-ratio:3/1;display:block}
+.xmas-head h2{font-family:"Playfair Display",Georgia,serif;color:#f5eedf;margin:0;font-size:clamp(30px,4.6vw,64px);line-height:1.05}
+.xmas-head p{color:#f0dfb8;margin:6px 0 0;font-size:clamp(16px,1.6vw,22px);letter-spacing:.06em}
+.xmas-fig .xmas-head{position:absolute;top:12%;right:5%;width:38%;text-align:right;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.mobile-only{display:none}
+@media(max-width:820px){
+  .xmas-fig .xmas-head{display:none}
+  .xmas .mobile-only{display:block;padding:18px 22px 22px;text-align:center;background:var(--green)}
+}
