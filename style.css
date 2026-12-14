@@ -77,3 +77,6 @@ footer a{color:#f0dfb8}
   .xmas-fig .xmas-head{display:none}
   .xmas .mobile-only{display:block;padding:18px 22px 22px;text-align:center;background:var(--green)}
 }
+.plate{margin:20px 0 0}
+.plate img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.plate figcaption{font-size:14px}
